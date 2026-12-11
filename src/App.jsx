@@ -205,5 +205,3 @@ function RoomForm({ data, onClose, onSave }) {
     <div className="modal-actions"><button type="button" className="secondary-btn" onClick={onClose}>Cancel</button><button className="primary-btn" type="submit">{data ? "Save changes" : "Add room"}</button></div>
   </form></Modal>;
 }
-
-// DevOps test change
