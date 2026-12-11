@@ -207,3 +207,5 @@ function RoomForm({ data, onClose, onSave }) {
 }
 
 // DevOps test change
+
+// Testing Vercel automatic deployment
